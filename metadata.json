@@ -1,0 +1,5 @@
+{
+  "name": "OppTracker",
+  "description": "A platform for students to track internship and job opportunities from notifications and screenshots.",
+  "requestFramePermissions": []
+}
